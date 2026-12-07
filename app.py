@@ -1,7 +1,7 @@
 import streamlit as st
 from content import CSS, BANNER, KPIS, nav, block, S, FOOTER
 
-st.set_page_config(page_title="Talentful | Technical Recruiter Plan | Adam Baig", page_icon="🎯", layout="wide")
+st.set_page_config(page_title="Talentful | Senior Technical Recruiter Plan | Adam Baig", page_icon="🎯", layout="wide")
 st.markdown(f"""<style>
 .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"] {{ background:#000000 !important; }}
 [data-testid="stHeader"] {{ background:rgba(0,0,0,0) !important; }}

@@ -1,4 +1,4 @@
-# Talentful case study: Technical Recruiter. Used by app.py (Streamlit) and build_preview.py.
+# Talentful case study: Senior Technical Recruiter (6-month FTC). Used by app.py (Streamlit) and build_preview.py.
 INK, CORAL, LILAC, MINT, PALE = "#000000", "#C9A646", "#8C6D1F", "#E6C766", "#141414"
 COLS = ["ink", "coral", "lilac", "mint"]
 HEX = {"ink": INK, "coral": CORAL, "lilac": LILAC, "mint": MINT}
@@ -270,11 +270,11 @@ def stats(items):
 
 BANNER = (
     '<div class="banner">' + ORBS +
-    '<span class="tag">Prepared for Talentful · Technical Recruiter</span><br>'
+    '<span class="tag">Prepared for Talentful · Senior Technical Recruiter (6-month FTC)</span><br>'
     '<span class="tag ctag">Embedded talent partner · Engineering hiring · UK &amp; EMEA</span>'
     '<div class="btitle"><span class="pl">Technical recruitment</span>, embedded with a <span class="co">global technology leader</span></div>'
     '<div class="bsub">How I would run end-to-end engineering hiring inside one of the world\'s largest technology companies: senior stakeholder partnership, a tight working model with technical sourcers, hiring events, a great candidate experience and confident offer and close</div>'
-    '<div class="by"><b>Adam Baig</b> · Technical Recruiter · London · '
+    '<div class="by"><b>Adam Baig</b> · Senior Technical Recruiter · London · '
     '<a href="https://www.linkedin.com/in/adambaiguk">LinkedIn</a> · <a href="https://peachbox-demo.streamlit.app">PeachBox. demo</a> · <a href="https://github.com/SkynetAI-Labs">GitHub</a></div>'
     '</div><div class="stripe"></div>')
 
@@ -285,7 +285,7 @@ KPIS = '<div class="kpis">' + "".join(
 
 S = []
 
-S.append(("Executive summary", p("This plan shows how I would deliver technical hiring as a Technical Recruiter embedded with one of Talentful's largest technology clients: how I would partner with engineering leaders, work with technical sourcers to build diverse pipelines, run hiring events, keep candidates engaged through demanding interview loops, and close offers in a competitive market.")
+S.append(("Executive summary", p("This plan shows how I would deliver technical hiring as a Senior Technical Recruiter embedded with one of Talentful's largest technology clients: how I would partner with engineering leaders, work with technical sourcers to build diverse pipelines, run hiring events, keep candidates engaged through demanding interview loops, and close offers in a competitive market.")
  + cards([
     ("The opportunity", "UK employers are growing technical teams again, with the strongest demand for cyber security, AI and cloud skills."),
     ("The challenge", "The best engineers are employed, well paid and approached constantly. Long interview loops and slow feedback lose them."),
@@ -316,7 +316,7 @@ S.append(("Who Talentful is", p("Talentful was founded in 2015 and brings togeth
     ["Clients", "Fast-scaling technology companies, including Alphabet, Microsoft, Pinterest, Atlassian, Expedia, Instacart and Miro"],
     ["Mission", "Help every company it works with grow to its highest potential, turning recruitment into a driver of business value"],
  ])
- + note("What this means for the role: Talentful is measured on outcomes, not CVs sent. A Technical Recruiter earns trust by raising the quality of hiring decisions, not just the number of interviews.")))
+ + note("What this means for the role: Talentful is measured on outcomes, not CVs sent. A Senior Technical Recruiter earns trust by raising the quality of hiring decisions, not just the number of interviews.")))
 
 S.append(("Market and demand: technical hiring in the UK", p("Demand for technical talent is rising again, and it is concentrated in specialist skills where supply is tight.")
  + stats([
@@ -423,6 +423,15 @@ S.append(("Raising the value of good talent practice", p("Part of the role is he
     ("Market reality", "Pay, competitor activity and talent supply shared so plans are realistic."),
  ], "two")))
 
+S.append(("Data-led pushback", p("Good talent partners challenge, not just take orders. When a brief or a habit puts hiring at risk, I bring evidence and a recommendation, not an opinion.")
+ + table(["Situation", "Evidence I bring", "What I recommend"], [
+    ["A brief with too many must-haves", "Talent map showing how few people meet every criterion", "Separate must-haves from nice-to-haves; open adjacent companies or step-up talent"],
+    ["Pay below the market", "Salary benchmarks and competing offers seen in the pipeline", "Adjust the band or the level before candidates are lost late"],
+    ["Too many interview stages or slow feedback", "Time-in-stage and drop-out data from the funnel", "Combine stages and agree a 24-hour feedback rule"],
+    ["One source of hire", "Source-of-hire and slate diversity data", "Add referrals, events and community channels"],
+ ])
+ + note("A real example: on the Ichthys LNG project, engineering leads wanted hyper-niche local hires. I used talent mapping to show how scarce that profile was, widened the brief, and the critical roles were filled on time.")))
+
 S.append(("Reporting and pipeline metrics", p("An example month for a Backend Engineer search, shared with the hiring manager and Talentful lead.")
  + bars([("Profiles sourced", 100, "200"), ("Approached", 60, "120"), ("Interested", 15, "30"),
          ("Recruiter screens", 11, "22"), ("Onsite or final loop", 5, "9"), ("Offers", 1, "2"), ("Hires", 1, "2")])
@@ -430,7 +439,8 @@ S.append(("Reporting and pipeline metrics", p("An example month for a Backend En
     ["Pipeline by role and stage", "Time to hire and time in stage"],
     ["Interview feedback turnaround", "Source of hire and slate diversity"],
     ["Risks and blockers", "Offer-accept rate and candidate satisfaction"],
- ])))
+ ])
+ + note("Knowing my numbers: if reply rates drop, I change the message or the target list; if hiring manager approval drops, I go back to calibration; if candidates stall between stages, I fix the loop. Every stage, note and decision is recorded accurately in the client's ATS, so the reporting can be trusted.")))
 
 S.append(("PeachBox.: applied AI in sourcing", '<div class="pb">' + p("<b>PeachBox.</b> is the AI recruitment platform I designed and built. It turns a plain-English brief into a ranked shortlist, explains why each person matches, and drafts outreach that I approve before anything is sent.")
  + ul(["Brief to ranked shortlist with a \"why this match\" panel",
@@ -438,7 +448,7 @@ S.append(("PeachBox.: applied AI in sourcing", '<div class="pb">' + p("<b>PeachB
        "Six-stage pipeline with conversion by stage and channel",
        "UK GDPR consent records built in"])
  + p('Watch the demo: <a href="https://peachbox-demo.streamlit.app">peachbox-demo.streamlit.app</a>') + "</div>"
- + note("Inside a client I would always use the client's approved tools and data rules. PeachBox. shows how I think about speed, quality and responsible AI.")))
+ + note("Inside a client I would always use the client's approved tools and data rules. AI speeds up research, mapping and outreach drafts; I check every shortlist and message before it is sent.")))
 
 S.append(("First 30-day plan", table(["When", "What I deliver"], [
     ["Week 1", "Learn the client's teams, tools and hiring bar; intake for every role; agree working rhythm with sourcers"],
@@ -465,7 +475,7 @@ def block(i):
     return (f'<div class="block" id="s{i+1}"><div class="bh c-{COLS[i % 4]}">'
             f'<small>SECTION {i+1:02d}</small>{t}</div><div class="bb">{body}</div></div>')
 
-FOOTER = ('<div class="footer">Prepared by Adam Baig for Talentful (Technical Recruiter) · London, UK · Built on public information only · '
+FOOTER = ('<div class="footer">Prepared by Adam Baig for Talentful (Senior Technical Recruiter, 6-month FTC) · London, UK · Built on public information only · '
           '<a href="https://peachbox-demo.streamlit.app">PeachBox. demo</a></div>')
 
 def full_html():
